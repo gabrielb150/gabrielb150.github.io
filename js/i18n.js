@@ -26,21 +26,30 @@ window.I18N = {
 
     /* hero */
     "hero.role": "Music Business · Artist Development",
-    "hero.headline": "I connect artists with the companies that grow their careers, and Brazilian music with the rest of the world.",
-    "hero.sub": "Berklee College of Music, Class of 2027 · Rio de Janeiro, Valencia, Boston",
+    "hero.headA": "Artists make the music.",
+    "hero.headB": "I help build everything around it.",
+    "hero.sub": "Berklee College of Music, Class of 2027. Building the bridge between Brazilian music and the global industry.",
     "hero.ctaWork": "See my work",
     "hero.ctaResume": "Resume",
     "hero.photoAlt": "Portrait of Gabriel Batista",
-    "hero.routeTitle": "Gabriel's route: Rio de Janeiro, then Valencia, then Boston",
+    "player.label": "My story as a playlist",
+    "player.now": "Now playing",
+    "player.album": "Class of 2027",
+    "player.prev": "Previous chapter",
+    "player.next": "Next chapter",
+    "player.play": "Play",
+    "player.pause": "Pause",
+    "player.cap.rio": "Guitar, piano, bass, and voice.",
+    "player.cap.valencia": "Co-founded Gigdoctors, a booking agency.",
+    "player.cap.boston": "Music Business (Management) at Berklee, Dean's List.",
+    "player.cap.next": "Looking for my first full-time role in artist development.",
     "city.rio": "Rio de Janeiro",
     "city.valencia": "Valencia",
     "city.boston": "Boston",
-    "route.rio": "Home",
-    "route.valencia": "2023 to 2024",
-    "route.boston": "2024 to now",
 
     /* who I am */
-    "who.title": "This is who I am (so far)",
+    "who.titleA": "This is who I am",
+    "who.titleB": "(so far)",
     "who.region": "Who I am, four chapters. Scroll or swipe to move through them.",
     "who.goto": "Go to chapter",
     "who.next": "Next",
@@ -104,7 +113,10 @@ window.I18N = {
     "skill.9": "Guitar, piano, voice, bass",
 
     /* work */
-    "work.title": "Selected work",
+    "work.titleA": "Selected",
+    "work.titleB": "work",
+    "work.bp.body": "A plain-language guide to how the music industry works, which I design, write, and build. It also includes Hourglass, a music history map and timeline.",
+    "work.bp.link": "Visit BluePrint",
     "work.1.title": "Casa CazéTV · FIFA World Cup 2026",
     "work.1.body": "Live music for the fan spaces across 18 event days in Rio de Janeiro and São Paulo. Researching acts, matching artists to the crowd and the moment, and keeping every day running.",
     "work.2.title": "CazéTV × UEFA Euro 2028",
@@ -118,7 +130,8 @@ window.I18N = {
     "work.5.body": "My first company. A booking agency built with a friend in Valencia, connecting Berklee talent with local venues.",
 
     /* heading */
-    "road.title": "Where I'm heading",
+    "road.titleA": "Where I'm",
+    "road.titleB": "heading",
     "road.1.label": "Now",
     "road.1.body": "My first full-time role in artist development: A&R, artist relations, management, or artist services, at a label, a streaming platform, or a distributor.",
     "road.2.label": "Next",
@@ -127,7 +140,8 @@ window.I18N = {
     "road.3.body": "Lead a music company, and leave the industry better than I found it.",
 
     /* contact */
-    "contact.title": "Let's talk",
+    "contact.titleA": "Let's",
+    "contact.titleB": "talk",
     "contact.body": "Open to conversations about artist development roles, collaborations, and Brazilian music.",
     "contact.email": "Email",
     "contact.copy": "Copy",
@@ -168,21 +182,30 @@ window.I18N = {
 
     /* hero */
     "hero.role": "Music Business · Desenvolvimento Artístico",
-    "hero.headline": "Conecto artistas às empresas que fazem suas carreiras crescerem, e a música brasileira ao resto do mundo.",
-    "hero.sub": "Berklee College of Music, turma de 2027 · Rio de Janeiro, Valência, Boston",
+    "hero.headA": "Os artistas fazem a música.",
+    "hero.headB": "Eu ajudo a construir tudo ao redor dela.",
+    "hero.sub": "Berklee College of Music, turma de 2027. Construindo a ponte entre a música brasileira e a indústria global.",
     "hero.ctaWork": "Ver trabalhos",
     "hero.ctaResume": "Currículo",
     "hero.photoAlt": "Retrato de Gabriel Batista",
-    "hero.routeTitle": "A rota do Gabriel: Rio de Janeiro, depois Valência, depois Boston",
+    "player.label": "Minha história como playlist",
+    "player.now": "Tocando agora",
+    "player.album": "Turma de 2027",
+    "player.prev": "Capítulo anterior",
+    "player.next": "Próximo capítulo",
+    "player.play": "Tocar",
+    "player.pause": "Pausar",
+    "player.cap.rio": "Violão, piano, baixo e voz.",
+    "player.cap.valencia": "Cofundei a Gigdoctors, uma agência de booking.",
+    "player.cap.boston": "Music Business (Management) na Berklee, Dean's List.",
+    "player.cap.next": "Buscando minha primeira posição full-time em desenvolvimento artístico.",
     "city.rio": "Rio de Janeiro",
     "city.valencia": "Valência",
     "city.boston": "Boston",
-    "route.rio": "Casa",
-    "route.valencia": "2023 a 2024",
-    "route.boston": "2024 até hoje",
 
     /* who I am */
-    "who.title": "Quem eu sou (até agora)",
+    "who.titleA": "Quem eu sou",
+    "who.titleB": "(até agora)",
     "who.region": "Quem eu sou, em quatro capítulos. Role ou deslize para navegar.",
     "who.goto": "Ir para o capítulo",
     "who.next": "Próximo",
@@ -246,7 +269,10 @@ window.I18N = {
     "skill.9": "Violão, piano, voz, baixo",
 
     /* work */
-    "work.title": "Trabalhos em destaque",
+    "work.titleA": "Trabalhos",
+    "work.titleB": "em destaque",
+    "work.bp.body": "Um guia em linguagem simples sobre como funciona a indústria da música, que eu desenho, escrevo e construo. Inclui também o Hourglass, um mapa e uma linha do tempo da história da música.",
+    "work.bp.link": "Visitar o BluePrint",
     "work.1.title": "Casa CazéTV · Copa do Mundo FIFA 2026",
     "work.1.body": "Música ao vivo para os espaços de torcida em 18 dias de evento no Rio de Janeiro e em São Paulo. Pesquisa de atrações, a escolha certa para cada público e momento, e cada dia funcionando.",
     "work.2.title": "CazéTV × UEFA Euro 2028",
@@ -260,7 +286,8 @@ window.I18N = {
     "work.5.body": "Minha primeira empresa. Uma agência de booking criada com um amigo em Valência, conectando talentos da Berklee a casas de show locais.",
 
     /* heading */
-    "road.title": "Para onde estou indo",
+    "road.titleA": "Para onde",
+    "road.titleB": "estou indo",
     "road.1.label": "Agora",
     "road.1.body": "Minha primeira posição full-time em desenvolvimento artístico: A&R, artist relations, management ou serviços para artistas, em uma gravadora, plataforma de streaming ou distribuidora.",
     "road.2.label": "Depois",
@@ -269,7 +296,8 @@ window.I18N = {
     "road.3.body": "Liderar uma empresa de música e deixar a indústria melhor do que eu encontrei.",
 
     /* contact */
-    "contact.title": "Vamos conversar",
+    "contact.titleA": "Vamos",
+    "contact.titleB": "conversar",
     "contact.body": "Aberto a conversas sobre vagas em desenvolvimento artístico, parcerias e música brasileira.",
     "contact.email": "E-mail",
     "contact.copy": "Copiar",

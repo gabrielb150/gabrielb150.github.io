@@ -170,8 +170,8 @@
       var target = document.getElementById(id);
       if (!target) return;
       e.preventDefault();
-      var navH = nav ? nav.offsetHeight : 0;
-      var y = id === 'top' ? 0 : target.getBoundingClientRect().top + window.scrollY - navH - 8;
+      var navH = nav ? nav.offsetHeight + 12 : 0;
+      var y = id === 'top' ? 0 : target.getBoundingClientRect().top + window.scrollY - navH - 16;
       window.scrollTo({ top: y, behavior: motionOK ? 'smooth' : 'auto' });
       if (window.history.pushState) window.history.pushState(null, '', '#' + id);
       if (id !== 'top') {
@@ -212,6 +212,142 @@
       }
     });
   });
+
+  /* ---------- 4b. nav theme: light pill over light sections ---------- */
+  var themed = $$('body [data-theme]');
+  function navTheme() {
+    if (!nav) return;
+    var probe = 12 + (nav.offsetHeight || 64) / 2;
+    var theme = null;
+    themed.forEach(function (el) {
+      var r = el.getBoundingClientRect();
+      if (r.top <= probe && r.bottom > probe) theme = el.getAttribute('data-theme');
+    });
+    if (!theme) theme = document.body.getAttribute('data-theme') || 'dark';
+    nav.classList.toggle('is-light', theme === 'light');
+  }
+  var navThemeTick = false;
+  window.addEventListener('scroll', function () {
+    if (navThemeTick) return;
+    navThemeTick = true;
+    requestAnimationFrame(function () { navThemeTick = false; navTheme(); });
+  }, { passive: true });
+  window.addEventListener('resize', navTheme);
+  navTheme();
+
+  /* ---------- 4c. liquid glass: light follows the pointer ---------- */
+  var finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  if (finePointer) {
+    $$('.glass').forEach(function (el) {
+      el.addEventListener('pointermove', function (e) {
+        var r = el.getBoundingClientRect();
+        el.style.setProperty('--mx', ((e.clientX - r.left) / r.width * 100).toFixed(1) + '%');
+        el.style.setProperty('--my', ((e.clientY - r.top) / r.height * 100).toFixed(1) + '%');
+      });
+    });
+  }
+
+  /* ---------- 4d. magnetic buttons ---------- */
+  if (finePointer && motionOK) {
+    $$('.magnetic').forEach(function (el) {
+      el.addEventListener('pointermove', function (e) {
+        var r = el.getBoundingClientRect();
+        var dx = e.clientX - (r.left + r.width / 2);
+        var dy = e.clientY - (r.top + r.height / 2);
+        el.style.transition = 'transform .15s ease-out';
+        el.style.transform = 'translate(' + (dx * 0.25).toFixed(1) + 'px,' + (dy * 0.35).toFixed(1) + 'px)';
+      });
+      el.addEventListener('pointerleave', function () {
+        el.style.transition = 'transform .6s cubic-bezier(.16,1,.3,1)';
+        el.style.transform = '';
+      });
+    });
+  }
+
+  /* ---------- 4e. the player: my story as a playlist ---------- */
+  var player = $('.player');
+  if (player) {
+    var TRACKS = [
+      { title: 'city.rio', meta: 'who.rio.meta', cap: 'player.cap.rio' },
+      { title: 'city.valencia', meta: 'who.valencia.meta', cap: 'player.cap.valencia' },
+      { title: 'city.boston', meta: 'who.boston.meta', cap: 'player.cap.boston' },
+      { title: 'who.next', meta: 'who.next.meta', cap: 'player.cap.next' }
+    ];
+    var TRACK_MS = 5200;
+    var pTitle = $('[data-track-title]', player);
+    var pCap = $('[data-track-caption]', player);
+    var pMeta = $('[data-track-meta]', player);
+    var pNum = $('[data-track-num]', player);
+    var pFill = $('.player__fill', player);
+    var playBtn = $('[data-player="play"]', player);
+    var listBtns = $$('[data-track]', player);
+    var idx = 2;
+    var playing = false;
+    var elapsed = TRACK_MS * 0.66;
+    var last = 0;
+    var raf = 0;
+    var visible = true;
+
+    var setFill = function () { if (pFill) pFill.style.setProperty('--t', Math.min(1, elapsed / TRACK_MS).toFixed(4)); };
+    var render = function () {
+      var tr = TRACKS[idx];
+      if (pTitle) pTitle.textContent = t(tr.title);
+      if (pCap) pCap.textContent = t(tr.cap);
+      if (pMeta) pMeta.textContent = t(tr.meta);
+      if (pNum) pNum.textContent = String(idx + 1);
+      listBtns.forEach(function (b, i) {
+        if (i === idx) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current');
+      });
+      if (playBtn) {
+        playBtn.setAttribute('aria-pressed', String(playing));
+        playBtn.setAttribute('aria-label', t(playing ? 'player.pause' : 'player.play'));
+      }
+      player.classList.toggle('is-playing', playing && visible);
+      setFill();
+    };
+    var go = function (i) {
+      idx = (i + TRACKS.length) % TRACKS.length;
+      elapsed = 0;
+      render();
+    };
+    var loop = function (now) {
+      raf = 0;
+      if (!playing || !visible) return;
+      if (last) elapsed += Math.min(100, now - last);
+      last = now;
+      if (elapsed >= TRACK_MS) go(idx + 1); else setFill();
+      raf = requestAnimationFrame(loop);
+    };
+    var kick = function () {
+      last = 0;
+      player.classList.toggle('is-playing', playing && visible);
+      if (playing && visible && !raf) raf = requestAnimationFrame(loop);
+    };
+    var setPlaying = function (on) { playing = on; render(); kick(); };
+
+    if (playBtn) playBtn.addEventListener('click', function () { setPlaying(!playing); });
+    $$('[data-player="prev"]', player).forEach(function (b) { b.addEventListener('click', function () { go(idx - 1); }); });
+    $$('[data-player="next"]', player).forEach(function (b) { b.addEventListener('click', function () { go(idx + 1); }); });
+    listBtns.forEach(function (b) {
+      b.addEventListener('click', function () { go(+b.getAttribute('data-track')); });
+    });
+
+    // only "plays" while it is on screen and the tab is visible
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (entries) {
+        visible = entries[0].isIntersecting && !document.hidden;
+        kick();
+      }).observe(player);
+    }
+    document.addEventListener('visibilitychange', function () {
+      var r = player.getBoundingClientRect();
+      visible = !document.hidden && r.bottom > 0 && r.top < window.innerHeight;
+      kick();
+    });
+    document.addEventListener('langchange', render);
+
+    if (motionOK) { idx = 0; elapsed = 0; setPlaying(true); } else { render(); }
+  }
 
   /* ---------- 5. who I am ---------- */
   var who = $('.who');
@@ -274,17 +410,6 @@
 
   // all screen sizes, motion allowed
   mm.add('(prefers-reduced-motion: no-preference)', function () {
-    // hero: draw the route Rio -> Valencia -> Boston
-    var line = $('#route-line');
-    if (line && line.getTotalLength) {
-      var len = line.getTotalLength();
-      var tl = gsap.timeline({ delay: 0.25 });
-      tl.fromTo(line, { strokeDasharray: len, strokeDashoffset: len }, { strokeDashoffset: 0, duration: 2.6, ease: 'power2.inOut' }, 0);
-      $$('.route__stop').forEach(function (stop, i) {
-        tl.from(stop, { opacity: 0, y: 8, duration: 0.6, ease: 'power2.out' }, i === 0 ? 0 : i * 1.25);
-      });
-    }
-
     // numbers: count up once
     $$('[data-count]').forEach(function (el) {
       var target = +el.getAttribute('data-count');
@@ -380,7 +505,7 @@
     }
 
     var cards = $$('.card');
-    var navH = nav ? nav.offsetHeight : 68;
+    var navH = parseFloat(getComputedStyle(root).getPropertyValue('--nav-h')) || 64;
     cards.forEach(function (card, i) {
       var next = cards[i + 1];
       if (!next) return;
@@ -391,7 +516,7 @@
         scrollTrigger: {
           trigger: next,
           start: 'top bottom',
-          end: 'top ' + (navH + 28 + (i + 1) * 14) + 'px',
+          end: 'top ' + (navH + 36 + (i + 1) * 14) + 'px',
           scrub: true
         }
       });
