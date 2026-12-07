@@ -69,5 +69,8 @@ It's live about a minute later. You can follow the progress in the repo's **Acti
 
 - **Who I am:** on wide screens, GSAP ScrollTrigger pins the section and turns vertical scroll into sideways movement. On phones and tablets it's a native swipe carousel (CSS scroll-snap) with dots.
 - **Selected work:** each card is `position: sticky`, so the next one slides over it. GSAP gently shrinks and dims the card underneath. On phones it's a normal list.
-- **Everything else** (route drawing, counters, timeline fill, roadmap) is a light ScrollTrigger effect.
+- **The player:** the hero's "Now playing" card cycles through the four chapters in `TRACKS` inside `js/main.js`. Its text comes from the `player.*`, `city.*` and `who.*.meta` keys in `js/i18n.js`.
+- **Liquid glass:** any element with the `glass` class gets the frosted look, and on desktop a soft light follows the pointer.
+- **Everything else** (counters, timeline fill, roadmap) is a light ScrollTrigger effect.
+- **Fonts** (Clash Display, Satoshi, Instrument Serif) are saved in `assets/fonts/`, so the site works offline.
 - With `prefers-reduced-motion` turned on, none of this runs and every section is shown statically.

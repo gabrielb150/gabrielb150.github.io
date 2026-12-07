@@ -16,13 +16,14 @@
 
 - "My angle is that I'm a bridge. Between artists and the companies that grow their careers, and between Brazilian music and the global industry."
 - "So the whole design follows that idea."
-  - The **route line** at the top draws my path: Rio de Janeiro, then Valencia, then Boston.
+  - The **music player** next to my name tells my story as a playlist: Rio de Janeiro, Valencia, Boston, and Next. My photo is the album art.
   - The **EN | PT toggle** makes the whole site bilingual, because the bridge goes both ways.
 
 ## 3. Design decisions (about 40 sec)
 
 - **Navy is my signature color.** It's professional, but I paired it with warm paper and sand tones and one clay accent, so it feels cozy instead of corporate.
-- **Fonts:** a warm serif for the big headlines and a clean sans for reading.
+- **Fonts:** Clash Display for my name and the big headlines, an italic serif for accents, and a clean sans for reading.
+- **Liquid glass.** The menu, the player and the panels are frosted glass over soft stage lights, like a concert. A light film grain keeps it from looking flat or generated.
 - **The scroll tells a story.** Some sections move sideways or stack like cards being dealt, so it feels like reading chapters, not scrolling a document.
 - **Mobile first.** On a phone the sideways part becomes a swipe carousel. And if someone has "reduce motion" turned on, everything shows up calm and static.
 
@@ -37,14 +38,14 @@
 
 Click and scroll in this order:
 
-1. **Hero:** point at the route line drawing Rio, then Valencia, then Boston. Mention the Resume and LinkedIn buttons.
+1. **Hero:** read the headline: "Artists make the music. I help build everything around it." Point at the player moving through Rio, Valencia, Boston, and Next. Tap a track or press pause. Mention the Resume and LinkedIn buttons.
 2. **This is who I am (so far):** scroll down slowly and the section moves **sideways** through 4 chapters. Point at the "1 / 4" counter and the route line filling in.
-3. **Numbers:** they count up as they appear (18 event days, 14M views, 1,300 attendees, 3 countries).
+3. **Numbers:** they count up as they appear (18 event days, 14M views, 1,300 attendees, 3 countries). Below them my skills scroll by like a ticker.
 4. **Experience:** the timeline line fills in navy as I scroll, and each role slides in.
-5. **Selected work:** the cards **stack** on top of each other. Stop on the Artist EPKs card and mention Press Play Kits, which I created.
+5. **Selected work:** the first card is **BluePrint**, the music industry guide I design, write and build. Then the cards **stack** on top of each other. Stop on the Artist EPKs card and mention Press Play Kits, which I created.
 6. **Where I'm heading:** Now, Next, Long term, each lighting up.
 7. **Toggle to PT** (top right): the whole site switches to Portuguese, and the Resume button now opens my Portuguese currículo.
-8. **Footer → LHUM 400 Portfolio:** show the hub page with all 6 items and their status.
+8. **Let's talk, then LHUM 400 Portfolio** (link at the very bottom): show the hub page with all 6 items and their status.
 9. (Optional) Switch to the LinkedIn tab for 10 seconds.
 
 ## 6. What's next before Friday (about 20 sec)
@@ -59,4 +60,4 @@ Click and scroll in this order:
 
 ## Backup plan
 
-If the Wi-Fi fails, open the local copy: in Finder go to **Documents › Personal › Gabriel Batista CVs › Personal Website** and double-click **index.html**. The scroll animations still work offline because GSAP is saved inside the project. Only the fonts fall back to the default ones.
+If the Wi-Fi fails, open the local copy: in Finder go to **Documents › Personal › Gabriel Batista CVs › Personal Website** and double-click **index.html**. Everything still works offline, fonts and animations included, because they are saved inside the project.
