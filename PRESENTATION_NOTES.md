@@ -22,7 +22,7 @@
 ## 3. Design decisions (about 40 sec)
 
 - **Navy is my signature color.** It's professional, but I paired it with warm paper and sand tones and one clay accent, so it feels cozy instead of corporate.
-- **Fonts:** Clash Display for my name and the big headlines, an italic serif for accents, and a clean sans for reading.
+- **Fonts:** Clash Display for my name and the big headlines, and a clean, simple sans (Satoshi) for everything else. No italics.
 - **Liquid glass.** The menu, the player and the panels are frosted glass over soft stage lights, like a concert. A light film grain keeps it from looking flat or generated.
 - **The scroll tells a story.** Some sections move sideways or stack like cards being dealt, so it feels like reading chapters, not scrolling a document.
 - **Mobile first.** On a phone the sideways part becomes a swipe carousel. And if someone has "reduce motion" turned on, everything shows up calm and static.

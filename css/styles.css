@@ -10,7 +10,6 @@
 @font-face { font-family: "Satoshi"; src: url("../assets/fonts/satoshi-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
 @font-face { font-family: "Satoshi"; src: url("../assets/fonts/satoshi-500.woff2") format("woff2"); font-weight: 500; font-display: swap; }
 @font-face { font-family: "Satoshi"; src: url("../assets/fonts/satoshi-700.woff2") format("woff2"); font-weight: 700; font-display: swap; }
-@font-face { font-family: "Instrument Serif"; src: url("../assets/fonts/instrument-serif-italic-latin.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
 
 :root {
   --night: #0B1428;
@@ -29,7 +28,6 @@
 
   --display: "Clash Display", "Satoshi", system-ui, sans-serif;
   --sans: "Satoshi", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-  --serif: "Instrument Serif", Georgia, "Times New Roman", serif;
 
   --nav-h: 64px;
   --wrap: 1240px;
@@ -141,7 +139,7 @@ em { font-style: normal; }
 }
 .sheet.work { overflow: visible; } /* sticky cards need visible overflow */
 
-/* big titles: grotesk + an italic serif accent */
+/* big titles: one typeface, the accent word only changes color */
 .title {
   font-family: var(--display);
   font-weight: 600;
@@ -153,10 +151,8 @@ em { font-style: normal; }
 .title em,
 .contact__title em,
 .hero__headline em {
-  font-family: var(--serif);
-  font-style: italic;
-  font-weight: 400;
-  letter-spacing: -.01em;
+  font: inherit;
+  letter-spacing: inherit;
 }
 .title em { color: var(--accent); }
 
@@ -467,7 +463,7 @@ html:not(.js) .progress { display: none; }
   letter-spacing: -.02em;
   color: #fff;
 }
-.hero__headline em { color: var(--clay-soft); font-size: 1.08em; }
+.hero__headline em { color: var(--clay-soft); }
 .hero__sub { margin: 20px 0 36px; max-width: 46ch; color: var(--fg-muted); font-size: 1.02rem; }
 .hero__ctas { display: flex; flex-wrap: wrap; gap: 12px; }
 
@@ -649,8 +645,9 @@ html:not(.js) .player__controls { display: none; }
   position: absolute;
   top: 14px; right: 24px;
   z-index: -1;
-  font-family: var(--serif);
-  font-style: italic;
+  font-family: var(--display);
+  font-weight: 600;
+  letter-spacing: -.04em;
   font-size: clamp(5rem, 9vw, 9rem);
   line-height: 1;
   color: rgba(255, 255, 255, .1);
@@ -735,9 +732,9 @@ html:not(.js) .who__dots { display: none; }
   display: flex;
   align-items: center;
   white-space: nowrap;
-  font-family: var(--serif);
-  font-style: italic;
-  font-size: clamp(1.6rem, 2.6vw, 2.4rem);
+  font-weight: 500;
+  letter-spacing: -.01em;
+  font-size: clamp(1.4rem, 2.2vw, 2rem);
   color: rgba(245, 241, 234, .9);
 }
 .ticker__list li::after { content: ""; width: 8px; height: 8px; margin-inline: clamp(22px, 3vw, 40px); border-radius: 50%; background: var(--clay); }
@@ -778,7 +775,7 @@ html:not(.motion) .ticker__list li:last-child::after { display: none; }
 }
 .tl__meta { font-size: .9rem; font-weight: 500; color: var(--fg-muted); }
 .tl__org { margin-top: 6px; font-family: var(--display); font-weight: 600; font-size: clamp(1.6rem, 1.6vw + 1rem, 2.3rem); line-height: 1.05; letter-spacing: -.025em; color: var(--navy); }
-.tl__role { margin-top: 6px; font-family: var(--serif); font-style: italic; font-size: 1.3rem; line-height: 1.3; color: var(--clay-ink); }
+.tl__role { margin-top: 6px; font-weight: 700; font-size: 1.08rem; line-height: 1.35; color: var(--clay-ink); }
 .tl__body { margin-top: 12px; max-width: 62ch; }
 
 .exp__extra { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(24px, 4vw, 56px); margin-top: clamp(64px, 8vw, 104px); }
@@ -832,7 +829,7 @@ html:not(.motion) .ticker__list li:last-child::after { display: none; }
   z-index: 2;
 }
 .card__body { display: flex; flex-direction: column; justify-content: space-between; gap: 32px; padding: clamp(28px, 4vw, 56px); }
-.card__num { font-family: var(--serif); font-style: italic; font-size: 1.6rem; line-height: 1; color: var(--clay-soft); }
+.card__num { font-weight: 700; font-size: 1rem; letter-spacing: .04em; line-height: 1; color: var(--clay-soft); font-variant-numeric: tabular-nums; }
 .card__title { font-family: var(--display); font-weight: 600; font-size: clamp(2rem, 3vw + .6rem, 3.4rem); line-height: 1; letter-spacing: -.035em; }
 .card__text { margin-top: 18px; max-width: 42ch; color: var(--on-dark-muted); font-size: clamp(1rem, .4vw + .92rem, 1.14rem); }
 .card__extra { margin-top: 16px; font-size: .98rem; }
@@ -884,9 +881,8 @@ html:not(.motion) .ticker__list li:last-child::after { display: none; }
   background: var(--navy);
   color: var(--paper);
   border: 1.5px solid var(--navy);
-  font-family: var(--serif);
-  font-style: italic;
-  font-size: 1.6rem;
+  font-weight: 700;
+  font-size: 1.25rem;
   transition: background-color .5s var(--ease), color .5s var(--ease), box-shadow .5s var(--ease);
 }
 .step__label { font-family: var(--display); font-weight: 600; font-size: clamp(2rem, 2.4vw + 1rem, 3.2rem); line-height: 1; letter-spacing: -.035em; color: var(--navy); margin-bottom: 14px; }
@@ -916,7 +912,7 @@ html:not(.motion) .ticker__list li:last-child::after { display: none; }
   letter-spacing: -.05em;
   color: #fff;
 }
-.contact__title em { display: block; color: var(--clay-soft); font-size: 1.05em; }
+.contact__title em { display: block; color: var(--clay-soft); }
 .contact__lead { margin-top: 26px; max-width: 32ch; font-size: clamp(1.1rem, .6vw + 1rem, 1.35rem); color: var(--fg-muted); }
 
 .contact__list { margin: 0; padding: 8px 28px; border-radius: 28px; }
@@ -972,7 +968,7 @@ html:not(.js) .copy { display: none; }
   box-shadow: inset 0 1px 0 #fff, 0 24px 50px -36px rgba(18, 28, 51, .4);
 }
 .pf-card__top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
-.pf-card__num { font-family: var(--serif); font-style: italic; font-size: 2.6rem; line-height: 1; color: var(--clay-ink); }
+.pf-card__num { font-family: var(--display); font-weight: 600; font-size: 2.2rem; letter-spacing: -.03em; line-height: 1; color: var(--clay-ink); }
 .pf-card h2 { font-family: var(--display); font-weight: 600; font-size: 1.5rem; line-height: 1.12; letter-spacing: -.02em; color: var(--navy); }
 .pf-card__note { color: var(--muted); font-size: .95rem; }
 .pf-card__links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 6px; }

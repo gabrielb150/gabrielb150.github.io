@@ -72,5 +72,5 @@ It's live about a minute later. You can follow the progress in the repo's **Acti
 - **The player:** the hero's "Now playing" card cycles through the four chapters in `TRACKS` inside `js/main.js`. Its text comes from the `player.*`, `city.*` and `who.*.meta` keys in `js/i18n.js`.
 - **Liquid glass:** any element with the `glass` class gets the frosted look, and on desktop a soft light follows the pointer.
 - **Everything else** (counters, timeline fill, roadmap) is a light ScrollTrigger effect.
-- **Fonts** (Clash Display, Satoshi, Instrument Serif) are saved in `assets/fonts/`, so the site works offline.
+- **Fonts** (Clash Display, Satoshi) are saved in `assets/fonts/`, so the site works offline.
 - With `prefers-reduced-motion` turned on, none of this runs and every section is shown statically.
