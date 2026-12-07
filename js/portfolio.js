@@ -91,13 +91,13 @@ window.PORTFOLIO_ITEMS = [
       var num = el('span', 'pf-card__num', String(item.n).padStart(2, '0'));
       num.setAttribute('aria-hidden', 'true');
       top.appendChild(num);
-      top.appendChild(el('span', 'badge badge--' + item.status, item.statusText[lang]));
       li.appendChild(top);
 
       var h = el('h2', null);
       h.appendChild(el('span', 'sr-only', t('pf.item') + ' ' + item.n + ': '));
       h.appendChild(document.createTextNode(item.title[lang]));
       li.appendChild(h);
+      li.appendChild(el('p', 'badge badge--' + item.status, item.statusText[lang]));
 
       if (item.note) li.appendChild(el('p', 'pf-card__note', item.note[lang]));
 

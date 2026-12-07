@@ -386,7 +386,7 @@
       if (!next) return;
       gsap.to(card, {
         scale: 0.94,
-        '--dim': 0.38,
+        '--dim': 0.25,
         ease: 'none',
         scrollTrigger: {
           trigger: next,
