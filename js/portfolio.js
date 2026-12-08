@@ -36,8 +36,8 @@ window.PORTFOLIO_ITEMS = [
       en: 'Five in Five, Part 1 (Who I Am) and Part 2 (Where I Am Heading)',
       pt: 'Five in Five, Parte 1 (Quem eu sou) e Parte 2 (Para onde estou indo)'
     },
-    status: 'progress',
-    statusText: { en: 'In progress', pt: 'Em andamento' },
+    status: 'done',
+    statusText: { en: 'Done', pt: 'Concluído' },
     links: [
       { label: { en: 'Who I am', pt: 'Quem eu sou' }, href: 'index.html#about' },
       { label: { en: "Where I'm heading", pt: 'Para onde estou indo' }, href: 'index.html#heading' }

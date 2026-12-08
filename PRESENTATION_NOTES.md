@@ -48,12 +48,13 @@ Click and scroll in this order:
 8. **Contact, then LHUM 400 Portfolio** (link at the very bottom): show the hub page with every item and its status, and open the Career Advancement Plan.
 9. (Optional) Switch to the LinkedIn tab for 10 seconds.
 
-## 6. What's next before Friday (about 20 sec)
+## 6. Where the portfolio stands (about 20 sec)
 
 - Cover letter (Item 2) is marked done: "I write a new cover letter for each job I apply to, so there isn't one general letter."
-- Five in Five deck, Part 1 and Part 2 (Item 4)
+- Five in Five, Part 1 and Part 2 (Item 4) are the "Who I am" and "Where I'm heading" sections of the site, marked done.
+- Career Advancement Plan (Item 5) has its own page, marked done.
 - Best work (Item 6) is BluePrint, marked done.
-- "When each one is done, I just flip its status on the portfolio page, so the site stays my living portfolio."
+- "Every item is done, and the site stays my living portfolio: I can update it as my career moves."
 
 ---
 
