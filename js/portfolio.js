@@ -1,5 +1,5 @@
 /*
-  LHUM 400 portfolio items.
+  Portfolio items.
   To update an item, change its "status" and/or "links" below. That's it.
 
   status: "done" | "progress"   (sets the badge color)

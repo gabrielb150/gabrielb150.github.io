@@ -9,7 +9,7 @@ window.I18N = {
     /* page */
     "meta.title": "Gabriel Batista · Music Business",
     "meta.description": "Gabriel Batista, Music Business (Management) student at Berklee College of Music, Class of 2027. Artist development, A&R, booking, and Brazilian music.",
-    "meta.titlePortfolio": "LHUM 400 Portfolio · Gabriel Batista",
+    "meta.titlePortfolio": "Gabriel Batista - Portfolio",
     "skip": "Skip to content",
 
     /* nav */
@@ -138,7 +138,7 @@ window.I18N = {
     "contact.copyLabel": "Copy email address",
     "contact.location": "Location",
     "contact.locationValue": "Boston, MA · Rio de Janeiro, Brazil",
-    "footer.portfolio": "LHUM 400 Portfolio",
+    "footer.portfolio": "Portfolio",
     "footer.top": "Back to top",
 
     /* career plan page */
@@ -169,11 +169,10 @@ window.I18N = {
     "plan.s3.title": "Music exportation",
     "plan.s3.1": "Understand what makes music ready to travel, and build the bridges between Brazil and global markets.",
     "plan.s4.title": "Lead a music company",
-    "plan.back": "Back to the LHUM 400 Portfolio",
+    "plan.back": "Back to the Portfolio",
     "meta.titlePlan": "Career Advancement Plan · Gabriel Batista",
 
     /* portfolio page */
-    "pf.eyebrow": "LHUM 400 · Fall 2026",
     "pf.title": "Gabriel Batista - Portfolio",
     "pf.item": "Item",
     "pf.back": "Back to the main site",
@@ -184,7 +183,7 @@ window.I18N = {
     /* page */
     "meta.title": "Gabriel Batista · Music Business",
     "meta.description": "Gabriel Batista, estudante de Music Business (Management) na Berklee College of Music, turma de 2027. Desenvolvimento artístico, A&R, booking e música brasileira.",
-    "meta.titlePortfolio": "Portfólio LHUM 400 · Gabriel Batista",
+    "meta.titlePortfolio": "Gabriel Batista - Portfólio",
     "skip": "Pular para o conteúdo",
 
     /* nav */
@@ -313,7 +312,7 @@ window.I18N = {
     "contact.copyLabel": "Copiar endereço de e-mail",
     "contact.location": "Localização",
     "contact.locationValue": "Boston, MA · Rio de Janeiro, Brasil",
-    "footer.portfolio": "Portfólio LHUM 400",
+    "footer.portfolio": "Portfólio",
     "footer.top": "Voltar ao topo",
 
     /* portfolio page */
@@ -345,10 +344,9 @@ window.I18N = {
     "plan.s3.title": "Exportação musical",
     "plan.s3.1": "Entender o que deixa uma música pronta para viajar e construir pontes entre o Brasil e os mercados globais.",
     "plan.s4.title": "Liderar uma empresa de música",
-    "plan.back": "Voltar ao Portfólio LHUM 400",
+    "plan.back": "Voltar ao Portfólio",
     "meta.titlePlan": "Plano de Avanço de Carreira · Gabriel Batista",
 
-    "pf.eyebrow": "LHUM 400 · Outono de 2026",
     "pf.title": "Gabriel Batista - Portfólio",
     "pf.item": "Item",
     "pf.back": "Voltar ao site principal",

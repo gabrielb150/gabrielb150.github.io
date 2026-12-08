@@ -45,7 +45,7 @@ Click and scroll in this order:
 5. **Selected work:** the first card is **BluePrint**, the music industry guide I design, write and build. Then the cards **stack** on top of each other. The second card is Press Play Kits, my own business making press kits for artists.
 6. **Where I'm heading:** Now, Next, Long term, each lighting up.
 7. **Toggle to PT** (top right): the whole site switches to Portuguese, and the Resume button now opens my Portuguese currículo.
-8. **Contact, then LHUM 400 Portfolio** (link at the very bottom): show the hub page with every item and its status, and open the Career Advancement Plan.
+8. **Contact, then Portfolio** (link at the very bottom): show the hub page with every item and its status, and open the Career Advancement Plan.
 9. (Optional) Switch to the LinkedIn tab for 10 seconds.
 
 ## 6. Where the portfolio stands (about 20 sec)
