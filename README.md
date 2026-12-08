@@ -74,3 +74,14 @@ It's live about a minute later. You can follow the progress in the repo's **Acti
 - **Everything else** (counters, timeline fill, roadmap) is a light ScrollTrigger effect.
 - **Fonts** (Satoshi) are saved in `assets/fonts/`, so the site works offline.
 - With `prefers-reduced-motion` turned on, none of this runs and every section is shown statically.
+
+## Cloudflare copy
+
+The site is also live at https://gabrielbatista-portfolio.gabi-828.workers.dev (Cloudflare Workers static assets, the current form of Cloudflare Pages).
+GitHub Pages updates on every push; Cloudflare does not. After pushing a change, publish it to Cloudflare too:
+
+```bash
+npx wrangler deploy
+```
+
+`wrangler.jsonc` holds the settings and `.assetsignore` keeps the notes, README and repo files off Cloudflare.

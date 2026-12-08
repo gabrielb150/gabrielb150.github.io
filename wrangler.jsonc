@@ -1,0 +1,10 @@
+// Cloudflare deploy config. To publish: npx wrangler deploy
+{
+  "name": "gabrielbatista-portfolio",
+  "compatibility_date": "2026-12-07",
+  "assets": {
+    "directory": "./",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "none"
+  }
+}
