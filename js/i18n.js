@@ -114,9 +114,9 @@ window.I18N = {
     "work.2.body": "Led the soundtrack for the broadcast rights announcement. 14 million views.",
     "work.3.title": "Brasil @ Berklee",
     "work.3.body": "Brazilian music and culture events at the Berklee Performance Center, with up to 1,300 attendees. Building a community for Brazilian music in Boston.",
-    "work.4.title": "Artist EPKs",
+    "work.4.title": "Press Play Kits",
     "work.4.body": "Interactive electronic press kits I design and build for artists, including Edu Herédia and Duda, to help them pitch to venues, labels, and press.",
-    "work.4.extra": "Made with Press Play Kits, which I created:",
+    "work.4.extra": "My own business, which I created:",
     "work.5.title": "Gigdoctors",
     "work.5.body": "My first company. A booking agency built with a friend in Valencia, connecting Berklee talent with local venues.",
 
@@ -290,9 +290,9 @@ window.I18N = {
     "work.2.body": "Liderei a trilha sonora do anúncio dos direitos de transmissão. 14 milhões de visualizações.",
     "work.3.title": "Brasil @ Berklee",
     "work.3.body": "Eventos de música e cultura brasileira no Berklee Performance Center, com até 1.300 pessoas. Construindo uma comunidade para a música brasileira em Boston.",
-    "work.4.title": "EPKs de artistas",
+    "work.4.title": "Press Play Kits",
     "work.4.body": "Press kits eletrônicos interativos que eu crio para artistas, como Edu Herédia e Duda, para ajudar na apresentação a casas de show, gravadoras e imprensa.",
-    "work.4.extra": "Feitos com a Press Play Kits, que eu criei:",
+    "work.4.extra": "Meu próprio negócio, que eu criei:",
     "work.5.title": "Gigdoctors",
     "work.5.body": "Minha primeira empresa. Uma agência de booking criada com um amigo em Valência, conectando talentos da Berklee a casas de show locais.",
 

@@ -42,7 +42,7 @@ Click and scroll in this order:
 2. **This is who I am (so far):** scroll down slowly and the section moves **sideways** through 4 chapters. Point at the "1 / 4" counter and the route line filling in.
 3. **Skills:** my skills and languages scroll by in a slow ticker.
 4. **Experience:** the timeline line fills in navy as I scroll, and each role slides in.
-5. **Selected work:** the first card is **BluePrint**, the music industry guide I design, write and build. Then the cards **stack** on top of each other. Stop on the Artist EPKs card and mention Press Play Kits, which I created.
+5. **Selected work:** the first card is **BluePrint**, the music industry guide I design, write and build. Then the cards **stack** on top of each other. The second card is Press Play Kits, my own business making press kits for artists.
 6. **Where I'm heading:** Now, Next, Long term, each lighting up.
 7. **Toggle to PT** (top right): the whole site switches to Portuguese, and the Resume button now opens my Portuguese currículo.
 8. **Contact, then LHUM 400 Portfolio** (link at the very bottom): show the hub page with every item and its status, and open the Career Advancement Plan.
