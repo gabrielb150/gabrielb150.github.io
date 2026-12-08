@@ -61,11 +61,6 @@ window.I18N = {
     "who.next.body": "Graduating in May 2027 and looking for my first full-time role in artist development.",
 
     /* numbers */
-    "numbers.title": "In numbers",
-    "numbers.1": "event days of live music booked for Casa CazéTV",
-    "numbers.2": "views on CazéTV's UEFA Euro 2028 announcement",
-    "numbers.3": "attendees at Brasil @ Berklee events",
-    "numbers.4": "countries worked in: Brazil, US, Spain",
 
     /* experience */
     "exp.title": "Experience",
@@ -138,8 +133,6 @@ window.I18N = {
     "road.3.body": "Lead a music company, and leave the industry better than I found it.",
 
     /* contact */
-    "contact.titleA": "Let's",
-    "contact.titleB": "talk",
     "contact.body": "Open to conversations about artist development roles, collaborations, and Brazilian music.",
     "contact.email": "Email",
     "contact.copy": "Copy",
@@ -215,11 +208,6 @@ window.I18N = {
     "who.next.body": "Me formo em maio de 2027 e estou buscando minha primeira posição full-time em desenvolvimento artístico.",
 
     /* numbers */
-    "numbers.title": "Em números",
-    "numbers.1": "dias de evento com música ao vivo na Casa CazéTV",
-    "numbers.2": "visualizações no anúncio da UEFA Euro 2028 da CazéTV",
-    "numbers.3": "pessoas nos eventos do Brasil @ Berklee",
-    "numbers.4": "países de atuação: Brasil, EUA e Espanha",
 
     /* experience */
     "exp.title": "Experiência",
@@ -292,8 +280,6 @@ window.I18N = {
     "road.3.body": "Liderar uma empresa de música e deixar a indústria melhor do que eu encontrei.",
 
     /* contact */
-    "contact.titleA": "Vamos",
-    "contact.titleB": "conversar",
     "contact.body": "Aberto a conversas sobre vagas em desenvolvimento artístico, parcerias e música brasileira.",
     "contact.email": "E-mail",
     "contact.copy": "Copiar",

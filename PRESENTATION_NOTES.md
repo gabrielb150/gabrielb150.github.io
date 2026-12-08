@@ -22,7 +22,7 @@
 ## 3. Design decisions (about 40 sec)
 
 - **Navy is my signature color.** It's professional, but I paired it with warm paper and sand tones and one clay accent, so it feels cozy instead of corporate.
-- **Fonts:** Clash Display for my name and the big headlines, and a clean, simple sans (Satoshi) for everything else. No italics.
+- **Fonts:** one calm, simple sans (Satoshi) everywhere, at quiet sizes, so it feels classy instead of loud. No italics.
 - **Liquid glass.** The menu, the Currently card and the panels are frosted glass over soft stage lights, like a concert. A light film grain keeps it from looking flat or generated.
 - **The scroll tells a story.** Some sections move sideways or stack like cards being dealt, so it feels like reading chapters, not scrolling a document.
 - **Mobile first.** On a phone the sideways part becomes a swipe carousel. And if someone has "reduce motion" turned on, everything shows up calm and static.
@@ -40,12 +40,12 @@ Click and scroll in this order:
 
 1. **Hero:** read the headline: "Artists make the music. I help build everything around it." Point at the Currently card: what I'm studying, my latest internship, BluePrint, and what I'm looking for. Mention the Resume and LinkedIn buttons.
 2. **This is who I am (so far):** scroll down slowly and the section moves **sideways** through 4 chapters. Point at the "1 / 4" counter and the route line filling in.
-3. **Numbers:** they count up as they appear (18 event days, 14M views, 1,300 attendees, 3 countries). Below them my skills scroll by like a ticker.
+3. **Skills:** my skills and languages scroll by in a slow ticker.
 4. **Experience:** the timeline line fills in navy as I scroll, and each role slides in.
 5. **Selected work:** the first card is **BluePrint**, the music industry guide I design, write and build. Then the cards **stack** on top of each other. Stop on the Artist EPKs card and mention Press Play Kits, which I created.
 6. **Where I'm heading:** Now, Next, Long term, each lighting up.
 7. **Toggle to PT** (top right): the whole site switches to Portuguese, and the Resume button now opens my Portuguese currículo.
-8. **Let's talk, then LHUM 400 Portfolio** (link at the very bottom): show the hub page with all 6 items and their status.
+8. **Contact, then LHUM 400 Portfolio** (link at the very bottom): show the hub page with all 6 items and their status.
 9. (Optional) Switch to the LinkedIn tab for 10 seconds.
 
 ## 6. What's next before Friday (about 20 sec)

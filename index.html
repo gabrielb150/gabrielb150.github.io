@@ -27,9 +27,9 @@
     if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('motion');
   </script>
 
-  <link rel="preload" href="assets/fonts/clash-display-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/satoshi-500.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/satoshi-400.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/styles.css?v=6">
+  <link rel="stylesheet" href="css/styles.css?v=7">
 </head>
 <body>
   <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
@@ -68,7 +68,7 @@
         <div class="glows" aria-hidden="true"><span class="glow glow--a"></span><span class="glow glow--b"></span><span class="glow glow--c"></span></div>
         <div class="wrap hero__grid">
           <div class="hero__text">
-            <p class="hero__role"><span class="dot" aria-hidden="true"></span><span data-i18n="hero.role">Music Business · Artist Development</span></p>
+            <p class="hero__role"><span data-i18n="hero.role">Music Business · Artist Development</span></p>
             <h1 class="hero__name" id="hero-name">
               <span class="line"><span>Gabriel</span></span>
               <span class="line"><span>Batista</span></span>
@@ -91,7 +91,7 @@
                 <p class="now__loc" data-i18n="contact.locationValue">Boston, MA · Rio de Janeiro, Brazil</p>
               </div>
             </div>
-            <p class="now__label" id="now-label"><span class="dot" aria-hidden="true"></span><span data-i18n="now.label">Currently</span></p>
+            <p class="now__label" id="now-label"><span data-i18n="now.label">Currently</span></p>
             <dl class="now__list">
               <div class="now__row">
                 <dt data-i18n="now.studying">Studying</dt>
@@ -169,17 +169,8 @@
         </div>
       </section>
 
-      <!-- NUMBERS + skills ticker -->
-      <section class="numbers" aria-labelledby="numbers-title">
-        <div class="wrap">
-          <h2 class="sr-only" id="numbers-title" data-i18n="numbers.title">In numbers</h2>
-          <ul class="numbers__grid">
-            <li class="stat"><span class="stat__num" data-count="18">18</span><span class="stat__label" data-i18n="numbers.1">event days of live music booked for Casa CazéTV</span></li>
-            <li class="stat"><span class="stat__num" data-count="14" data-suffix="M">14M</span><span class="stat__label" data-i18n="numbers.2">views on CazéTV's UEFA Euro 2028 announcement</span></li>
-            <li class="stat"><span class="stat__num" data-count="1300">1,300</span><span class="stat__label" data-i18n="numbers.3">attendees at Brasil @ Berklee events</span></li>
-            <li class="stat"><span class="stat__num" data-count="3">3</span><span class="stat__label" data-i18n="numbers.4">countries worked in: Brazil, US, Spain</span></li>
-          </ul>
-        </div>
+      <!-- skills ticker -->
+      <section class="numbers" aria-labelledby="skills-title">
         <div class="ticker" role="group" aria-labelledby="skills-title">
           <h3 class="sr-only" id="skills-title" data-i18n="exp.skills">Skills</h3>
           <div class="ticker__track">
@@ -520,7 +511,7 @@
       <div class="glows" aria-hidden="true"><span class="glow glow--b"></span><span class="glow glow--a"></span></div>
       <div class="wrap contact__grid">
         <div>
-          <h2 class="contact__title" id="contact-title"><span data-i18n="contact.titleA">Let's</span> <em data-i18n="contact.titleB">talk</em></h2>
+          <h2 class="sr-only" id="contact-title" data-i18n="nav.contact">Contact</h2>
           <p class="contact__lead" data-i18n="contact.body">Open to conversations about artist development roles, collaborations, and Brazilian music.</p>
         </div>
         <dl class="contact__list glass">
@@ -556,7 +547,7 @@
 
   <script src="js/vendor/gsap.min.js" defer></script>
   <script src="js/vendor/ScrollTrigger.min.js" defer></script>
-  <script src="js/i18n.js?v=6" defer></script>
-  <script src="js/main.js?v=6" defer></script>
+  <script src="js/i18n.js?v=7" defer></script>
+  <script src="js/main.js?v=7" defer></script>
 </body>
 </html>

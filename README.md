@@ -72,5 +72,5 @@ It's live about a minute later. You can follow the progress in the repo's **Acti
 - **Currently card:** the glass card next to the name lives in `index.html` (class `now`). Its text comes from the `now.*` keys in `js/i18n.js`.
 - **Liquid glass:** any element with the `glass` class gets the frosted look, and on desktop a soft light follows the pointer.
 - **Everything else** (counters, timeline fill, roadmap) is a light ScrollTrigger effect.
-- **Fonts** (Clash Display, Satoshi) are saved in `assets/fonts/`, so the site works offline.
+- **Fonts** (Satoshi) are saved in `assets/fonts/`, so the site works offline.
 - With `prefers-reduced-motion` turned on, none of this runs and every section is shown statically.
