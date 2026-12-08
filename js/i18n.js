@@ -174,8 +174,7 @@ window.I18N = {
 
     /* portfolio page */
     "pf.eyebrow": "LHUM 400 · Fall 2026",
-    "pf.title": "LHUM 400 Portfolio",
-    "pf.intro": "My Professional Development Portfolio for LHUM 400 with Professor Joe Miglio, Berklee College of Music, Fall 2026.",
+    "pf.title": "Gabriel Batista - Portfolio",
     "pf.item": "Item",
     "pf.back": "Back to the main site",
     "pf.noscript": "This list needs JavaScript. You can still open the main site, the resume, and LinkedIn from the menu above."
@@ -350,8 +349,7 @@ window.I18N = {
     "meta.titlePlan": "Plano de Avanço de Carreira · Gabriel Batista",
 
     "pf.eyebrow": "LHUM 400 · Outono de 2026",
-    "pf.title": "Portfólio LHUM 400",
-    "pf.intro": "Meu Portfólio de Desenvolvimento Profissional para a disciplina LHUM 400 com o professor Joe Miglio, Berklee College of Music, outono de 2026.",
+    "pf.title": "Gabriel Batista - Portfólio",
     "pf.item": "Item",
     "pf.back": "Voltar ao site principal",
     "pf.noscript": "Esta lista precisa de JavaScript. Você ainda pode abrir o site principal, o currículo e o LinkedIn pelo menu acima."
