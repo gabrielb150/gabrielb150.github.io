@@ -39,8 +39,7 @@ window.PORTFOLIO_ITEMS = [
     status: 'done',
     statusText: { en: 'Done', pt: 'Concluído' },
     links: [
-      { label: { en: 'Who I am', pt: 'Quem eu sou' }, href: 'index.html#about' },
-      { label: { en: "Where I'm heading", pt: 'Para onde estou indo' }, href: 'index.html#heading' }
+      { label: { en: 'Five in Five (PDF)', pt: 'Five in Five (PDF)' }, href: 'assets/Gabriel_Batista_Five_in_Five.pdf' }
     ]
   },
   {

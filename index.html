@@ -29,7 +29,7 @@
 
   <link rel="preload" href="assets/fonts/satoshi-500.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/satoshi-400.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/styles.css?v=11">
+  <link rel="stylesheet" href="css/styles.css?v=12">
 </head>
 <body>
   <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
@@ -278,40 +278,41 @@
                 <a class="card__link" href="https://blueprint.gabi-828.workers.dev/" target="_blank" rel="noopener"><span data-i18n="work.bp.link">Visit BluePrint</span> <span aria-hidden="true">↗</span></a>
               </div>
             </div>
-            <div class="card__art" aria-hidden="true">
-              <svg viewBox="0 0 400 320" preserveAspectRatio="xMidYMid slice">
-                <defs>
-                  <pattern id="bpSmall" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#F5F1EA" stroke-opacity=".07"/></pattern>
-                  <pattern id="bpBig" width="80" height="80" patternUnits="userSpaceOnUse"><rect width="80" height="80" fill="url(#bpSmall)"/><path d="M80 0H0V80" fill="none" stroke="#F5F1EA" stroke-opacity=".16"/></pattern>
-                </defs>
-                <rect width="400" height="320" fill="#16264A"/>
-                <rect width="400" height="320" fill="url(#bpBig)"/>
-                <g fill="none" stroke="#F5F1EA" stroke-width="1.6" stroke-opacity=".85">
-                  <path d="M200 92 V122 M110 122 H290 M110 122 V150 M200 122 V150 M290 122 V150"/>
-                  <path d="M110 186 V206 M80 206 H140 M80 206 V226 M140 206 V226"/>
-                  <path d="M290 186 V206 M260 206 H320 M260 206 V226 M320 206 V226"/>
-                  <rect x="160" y="58" width="80" height="34" rx="6"/>
-                  <rect x="80" y="150" width="60" height="36" rx="6"/>
-                  <rect x="170" y="150" width="60" height="36" rx="6" stroke="#FFFFFF" stroke-opacity="1"/>
-                  <rect x="260" y="150" width="60" height="36" rx="6"/>
-                  <rect x="60" y="226" width="40" height="26" rx="5"/>
-                  <rect x="120" y="226" width="40" height="26" rx="5"/>
-                  <rect x="240" y="226" width="40" height="26" rx="5"/>
-                  <rect x="300" y="226" width="40" height="26" rx="5"/>
-                </g>
-                <circle cx="200" cy="168" r="5" fill="#FFFFFF"/>
-                <g stroke="#F5F1EA" stroke-opacity=".5" stroke-width="1" fill="none">
-                  <rect x="292" y="270" width="96" height="40"/>
-                  <path d="M292 284 H388 M340 270 V310"/>
-                </g>
-                <path d="M24 40 H64 M24 40 V80" stroke="#FFFFFF" stroke-width="2"/>
-              </svg>
+            <div class="card__art card__art--img" aria-hidden="true">
+              <img src="assets/work/blueprint.jpg" style="object-position: 50% 55%" alt="" loading="lazy" decoding="async">
             </div>
           </li>
 
           <li class="card" style="--i:1">
             <div class="card__body">
               <p class="card__num">02</p>
+              <div>
+                <h3 class="card__title" data-i18n="work.4.title">Artist EPKs</h3>
+                <p class="card__text" data-i18n="work.4.body">Interactive electronic press kits I design and build for artists, including Edu Herédia and Duda, to help them pitch to venues, labels, and press.</p>
+                <p class="card__extra"><span data-i18n="work.4.extra">Made with Press Play Kits, which I created:</span> <a href="https://pressplaykits.com" target="_blank" rel="noopener">pressplaykits.com</a></p>
+              </div>
+            </div>
+            <div class="card__art card__art--img" aria-hidden="true">
+              <img src="assets/work/press-play-kits.jpg" alt="" loading="lazy" decoding="async">
+            </div>
+          </li>
+
+          <li class="card card--light" style="--i:2">
+            <div class="card__body">
+              <p class="card__num">03</p>
+              <div>
+                <h3 class="card__title" data-i18n="work.3.title">Brasil @ Berklee</h3>
+                <p class="card__text" data-i18n="work.3.body">Brazilian music and culture events at the Berklee Performance Center, with up to 1,300 attendees. Building a community for Brazilian music in Boston.</p>
+              </div>
+            </div>
+            <div class="card__art card__art--img card__art--logo" aria-hidden="true">
+              <img src="assets/work/brasil-at-berklee.png" alt="" loading="lazy" decoding="async">
+            </div>
+          </li>
+
+          <li class="card" style="--i:3">
+            <div class="card__body">
+              <p class="card__num">04</p>
               <div>
                 <h3 class="card__title" data-i18n="work.1.title">Casa CazéTV · FIFA World Cup 2026</h3>
                 <p class="card__text" data-i18n="work.1.body">Live music for the fan spaces across 18 event days in Rio de Janeiro and São Paulo. Researching acts, matching artists to the crowd and the moment, and keeping every day running.</p>
@@ -344,9 +345,9 @@
             </div>
           </li>
 
-          <li class="card card--light" style="--i:2">
+          <li class="card card--light" style="--i:4">
             <div class="card__body">
-              <p class="card__num">03</p>
+              <p class="card__num">05</p>
               <div>
                 <h3 class="card__title" data-i18n="work.2.title">CazéTV × UEFA Euro 2028</h3>
                 <p class="card__text" data-i18n="work.2.body">Led the soundtrack for the broadcast rights announcement. 14 million views.</p>
@@ -381,67 +382,6 @@
                 <rect x="38" y="282" width="328" height="3" rx="1.5" fill="#F5F1EA" fill-opacity=".2"/>
                 <rect x="38" y="282" width="190" height="3" rx="1.5" fill="#FFFFFF"/>
                 <circle cx="228" cy="283.5" r="6" fill="#F5F1EA"/>
-              </svg>
-            </div>
-          </li>
-
-          <li class="card" style="--i:3">
-            <div class="card__body">
-              <p class="card__num">04</p>
-              <div>
-                <h3 class="card__title" data-i18n="work.3.title">Brasil @ Berklee</h3>
-                <p class="card__text" data-i18n="work.3.body">Brazilian music and culture events at the Berklee Performance Center, with up to 1,300 attendees. Building a community for Brazilian music in Boston.</p>
-              </div>
-            </div>
-            <div class="card__art" aria-hidden="true">
-              <svg viewBox="0 0 400 320" preserveAspectRatio="xMidYMid slice">
-                <defs>
-                  <pattern id="crowd3" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="3.6" fill="#F5F1EA"/></pattern>
-                  <radialGradient id="fade3" cx="50%" cy="20%" r="85%">
-                    <stop offset="0" stop-color="#fff"/>
-                    <stop offset="1" stop-color="#fff" stop-opacity=".08"/>
-                  </radialGradient>
-                  <mask id="mask3"><rect width="400" height="320" fill="url(#fade3)"/></mask>
-                </defs>
-                <rect width="400" height="320" fill="#0E1830"/>
-                <path d="M120 70 H280 L300 100 H100 Z" fill="#FFFFFF"/>
-                <rect x="100" y="100" width="200" height="6" fill="#F5F1EA" fill-opacity=".6"/>
-                <path d="M0 140 Q200 100 400 140 V320 H0 Z" fill="url(#crowd3)" mask="url(#mask3)"/>
-                <circle cx="200" cy="168" r="5" fill="#FFFFFF"/>
-                <circle cx="152" cy="200" r="5" fill="#FFFFFF"/>
-                <circle cx="264" cy="216" r="5" fill="#FFFFFF"/>
-              </svg>
-            </div>
-          </li>
-
-          <li class="card card--light" style="--i:4">
-            <div class="card__body">
-              <p class="card__num">05</p>
-              <div>
-                <h3 class="card__title" data-i18n="work.4.title">Artist EPKs</h3>
-                <p class="card__text" data-i18n="work.4.body">Interactive electronic press kits I design and build for artists, including Edu Herédia and Duda, to help them pitch to venues, labels, and press.</p>
-                <p class="card__extra"><span data-i18n="work.4.extra">Made with Press Play Kits, which I created:</span> <a href="https://pressplaykits.com" target="_blank" rel="noopener">pressplaykits.com</a></p>
-              </div>
-            </div>
-            <div class="card__art" aria-hidden="true">
-              <svg viewBox="0 0 400 320" preserveAspectRatio="xMidYMid slice">
-                <rect width="400" height="320" fill="#1C2B4B"/>
-                <g transform="translate(70 34)">
-                  <rect width="260" height="252" rx="14" fill="#F5F1EA"/>
-                  <rect width="260" height="26" rx="14" fill="#EAE2D4"/>
-                  <rect y="14" width="260" height="12" fill="#EAE2D4"/>
-                  <circle cx="16" cy="13" r="4" fill="#FFFFFF"/>
-                  <circle cx="30" cy="13" r="4" fill="#1C2B4B" fill-opacity=".25"/>
-                  <circle cx="44" cy="13" r="4" fill="#1C2B4B" fill-opacity=".25"/>
-                  <rect x="18" y="42" width="224" height="88" rx="8" fill="#1C2B4B"/>
-                  <circle cx="130" cy="86" r="18" fill="#F5F1EA"/>
-                  <polygon points="124,76 124,96 140,86" fill="#1C2B4B"/>
-                  <rect x="18" y="146" width="120" height="12" rx="6" fill="#1C2B4B"/>
-                  <rect x="18" y="168" width="200" height="7" rx="3.5" fill="#1C2B4B" fill-opacity=".25"/>
-                  <rect x="18" y="182" width="176" height="7" rx="3.5" fill="#1C2B4B" fill-opacity=".25"/>
-                  <rect x="18" y="210" width="66" height="24" rx="12" fill="#FFFFFF"/>
-                  <rect x="92" y="210" width="66" height="24" rx="12" fill="none" stroke="#1C2B4B" stroke-opacity=".4" stroke-width="2"/>
-                </g>
               </svg>
             </div>
           </li>
@@ -546,7 +486,7 @@
 
   <script src="js/vendor/gsap.min.js" defer></script>
   <script src="js/vendor/ScrollTrigger.min.js" defer></script>
-  <script src="js/i18n.js?v=11" defer></script>
-  <script src="js/main.js?v=11" defer></script>
+  <script src="js/i18n.js?v=12" defer></script>
+  <script src="js/main.js?v=12" defer></script>
 </body>
 </html>

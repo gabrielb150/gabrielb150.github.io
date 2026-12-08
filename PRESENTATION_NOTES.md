@@ -51,7 +51,7 @@ Click and scroll in this order:
 ## 6. Where the portfolio stands (about 20 sec)
 
 - Cover letter (Item 2) is marked done: "I write a new cover letter for each job I apply to, so there isn't one general letter."
-- Five in Five, Part 1 and Part 2 (Item 4) are the "Who I am" and "Where I'm heading" sections of the site, marked done.
+- Five in Five (Item 4) is my presentation, linked as a PDF, marked done.
 - Career Advancement Plan (Item 5) has its own page, marked done.
 - Best work (Item 6) is BluePrint, marked done.
 - "Every item is done, and the site stays my living portfolio: I can update it as my career moves."
