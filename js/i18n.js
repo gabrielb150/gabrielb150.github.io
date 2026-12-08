@@ -26,8 +26,6 @@ window.I18N = {
 
     /* hero */
     "hero.role": "Music Business · Artist Development",
-    "hero.headA": "Artists make the music.",
-    "hero.headB": "I help build everything around it.",
     "hero.sub": "Berklee College of Music, Class of 2027. Building the bridge between Brazilian music and the global industry.",
     "hero.ctaWork": "See my work",
     "hero.ctaResume": "Resume",
@@ -173,8 +171,6 @@ window.I18N = {
 
     /* hero */
     "hero.role": "Music Business · Desenvolvimento Artístico",
-    "hero.headA": "Os artistas fazem a música.",
-    "hero.headB": "Eu ajudo a construir tudo ao redor dela.",
     "hero.sub": "Berklee College of Music, turma de 2027. Construindo a ponte entre a música brasileira e a indústria global.",
     "hero.ctaWork": "Ver trabalhos",
     "hero.ctaResume": "Currículo",

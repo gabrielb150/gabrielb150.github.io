@@ -149,8 +149,7 @@ em { font-style: normal; }
   color: var(--heading);
 }
 .title em,
-.contact__title em,
-.hero__headline em {
+.contact__title em {
   font: inherit;
   letter-spacing: inherit;
 }
@@ -440,26 +439,14 @@ html:not(.js) .progress { display: none; }
 .motion .hero__name .line:last-child > span { animation-delay: .12s; }
 @keyframes rise { from { transform: translateY(105%); } to { transform: none; } }
 
-.hero__headline {
-  max-width: 22ch;
-  font-family: var(--display);
-  font-weight: 500;
-  font-size: clamp(1.25rem, .9vw + .95rem, 1.6rem);
-  line-height: 1.35;
-  letter-spacing: -.01em;
-  color: #fff;
-}
-.hero__headline em { color: var(--accent); }
 .hero__sub { margin: 20px 0 36px; max-width: 46ch; color: var(--fg-muted); font-size: 1.02rem; }
 .hero__ctas { display: flex; flex-wrap: wrap; gap: 12px; }
 
 .motion .hero__role,
-.motion .hero__headline,
 .motion .hero__sub,
 .motion .hero__ctas,
 .motion .now { animation: fade-up 1s var(--ease-out) both; }
-.motion .hero__headline { animation-delay: .25s; }
-.motion .hero__sub { animation-delay: .35s; }
+.motion .hero__sub { animation-delay: .25s; }
 .motion .hero__ctas { animation-delay: .45s; }
 .motion .now { animation-delay: .4s; }
 @keyframes fade-up { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }

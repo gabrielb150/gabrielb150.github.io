@@ -23,7 +23,7 @@ No framework and no build step. It's plain HTML, CSS and JS.
 ## How to edit the text
 
 1. Open `js/i18n.js`.
-2. Find the line you want (for example `"hero.headline"`).
+2. Find the line you want (for example `"hero.sub"`).
 3. Change it in **both** `en` and `pt`.
 
 Rules for the copy: no em dashes, always "Gabriel", Portuguese uses "você".

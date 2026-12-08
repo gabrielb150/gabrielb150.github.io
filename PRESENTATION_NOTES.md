@@ -38,7 +38,7 @@
 
 Click and scroll in this order:
 
-1. **Hero:** read the headline: "Artists make the music. I help build everything around it." Point at the Currently card: what I'm studying, my latest internship, BluePrint, and what I'm looking for. Mention the Resume and LinkedIn buttons.
+1. **Hero:** introduce myself and point at the Currently card: what I'm studying, my latest internship, BluePrint, and what I'm looking for. Mention the Resume and LinkedIn buttons.
 2. **This is who I am (so far):** scroll down slowly and the section moves **sideways** through 4 chapters. Point at the "1 / 4" counter and the route line filling in.
 3. **Skills:** my skills and languages scroll by in a slow ticker.
 4. **Experience:** the timeline line fills in navy as I scroll, and each role slides in.
