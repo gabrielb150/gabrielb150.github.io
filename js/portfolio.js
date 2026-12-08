@@ -55,10 +55,14 @@ window.PORTFOLIO_ITEMS = [
   {
     n: 6,
     title: { en: 'Example of My Best Work', pt: 'Exemplo do meu melhor trabalho' },
-    status: 'progress',
-    statusText: { en: 'In progress', pt: 'Em andamento' },
+    status: 'done',
+    statusText: { en: 'Done', pt: 'Concluído' },
+    note: {
+      en: 'BluePrint: a plain-language guide to how the music industry works, which I design, write, and build. It also includes Hourglass, a music history map and timeline.',
+      pt: 'BluePrint: um guia em linguagem simples sobre como funciona a indústria da música, que eu desenho, escrevo e construo. Inclui também o Hourglass, um mapa e uma linha do tempo da história da música.'
+    },
     links: [
-      { label: { en: 'Selected work', pt: 'Trabalhos em destaque' }, href: 'index.html#work' }
+      { label: { en: 'Visit BluePrint', pt: 'Visitar o BluePrint' }, href: 'https://blueprint.gabi-828.workers.dev/' }
     ]
   }
 ];

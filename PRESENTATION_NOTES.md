@@ -52,7 +52,7 @@ Click and scroll in this order:
 
 - Cover letter (Item 2) is marked done: "I write a new cover letter for each job I apply to, so there isn't one general letter."
 - Five in Five deck, Part 1 and Part 2 (Item 4)
-- Best work piece (Item 6)
+- Best work (Item 6) is BluePrint, marked done.
 - "When each one is done, I just flip its status on the portfolio page, so the site stays my living portfolio."
 
 ---
