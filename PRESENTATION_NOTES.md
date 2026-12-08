@@ -16,14 +16,14 @@
 
 - "My angle is that I'm a bridge. Between artists and the companies that grow their careers, and between Brazilian music and the global industry."
 - "So the whole design follows that idea."
-  - The **music player** next to my name tells my story as a playlist: Rio de Janeiro, Valencia, Boston, and Next. My photo is the album art.
+  - The **Currently** card next to my name shows where I am right now: studying at Berklee, my LiveMode (CazéTV) internship, BluePrint, and the role I'm looking for.
   - The **EN | PT toggle** makes the whole site bilingual, because the bridge goes both ways.
 
 ## 3. Design decisions (about 40 sec)
 
 - **Navy is my signature color.** It's professional, but I paired it with warm paper and sand tones and one clay accent, so it feels cozy instead of corporate.
 - **Fonts:** Clash Display for my name and the big headlines, and a clean, simple sans (Satoshi) for everything else. No italics.
-- **Liquid glass.** The menu, the player and the panels are frosted glass over soft stage lights, like a concert. A light film grain keeps it from looking flat or generated.
+- **Liquid glass.** The menu, the Currently card and the panels are frosted glass over soft stage lights, like a concert. A light film grain keeps it from looking flat or generated.
 - **The scroll tells a story.** Some sections move sideways or stack like cards being dealt, so it feels like reading chapters, not scrolling a document.
 - **Mobile first.** On a phone the sideways part becomes a swipe carousel. And if someone has "reduce motion" turned on, everything shows up calm and static.
 
@@ -38,7 +38,7 @@
 
 Click and scroll in this order:
 
-1. **Hero:** read the headline: "Artists make the music. I help build everything around it." Point at the player moving through Rio, Valencia, Boston, and Next. Tap a track or press pause. Mention the Resume and LinkedIn buttons.
+1. **Hero:** read the headline: "Artists make the music. I help build everything around it." Point at the Currently card: what I'm studying, my latest internship, BluePrint, and what I'm looking for. Mention the Resume and LinkedIn buttons.
 2. **This is who I am (so far):** scroll down slowly and the section moves **sideways** through 4 chapters. Point at the "1 / 4" counter and the route line filling in.
 3. **Numbers:** they count up as they appear (18 event days, 14M views, 1,300 attendees, 3 countries). Below them my skills scroll by like a ticker.
 4. **Experience:** the timeline line fills in navy as I scroll, and each role slides in.

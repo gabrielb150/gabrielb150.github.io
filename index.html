@@ -82,40 +82,34 @@
             </div>
           </div>
 
-          <!-- glass music player: the story so far, as a playlist -->
-          <aside class="player glass" aria-label="My story as a playlist" data-i18n-attr="aria-label:player.label">
-            <div class="player__top">
-              <span class="player__label" data-i18n="player.now">Now playing</span>
-              <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-            </div>
-            <div class="player__main">
-              <img class="player__art" src="assets/gabriel-batista.jpg" width="84" height="84" alt="Portrait of Gabriel Batista" data-i18n-attr="alt:hero.photoAlt">
-              <div class="player__meta">
-                <p class="player__title" data-track-title>Boston</p>
-                <p class="player__artist">Gabriel Batista · <span data-i18n="player.album">Class of 2027</span></p>
+          <!-- glass "Currently" card: where things stand right now -->
+          <aside class="now glass" aria-labelledby="now-label">
+            <div class="now__head">
+              <img class="now__photo" src="assets/gabriel-batista.jpg" width="64" height="64" alt="Portrait of Gabriel Batista" data-i18n-attr="alt:hero.photoAlt">
+              <div>
+                <p class="now__name">Gabriel Batista</p>
+                <p class="now__loc" data-i18n="contact.locationValue">Boston, MA · Rio de Janeiro, Brazil</p>
               </div>
             </div>
-            <p class="player__caption" data-track-caption aria-live="polite">Music Business (Management) at Berklee, Dean's List.</p>
-            <div class="player__bar" aria-hidden="true"><span class="player__fill"></span></div>
-            <div class="player__times" aria-hidden="true"><span data-track-meta>2024 to now</span><span><span data-track-num>3</span> / 4</span></div>
-            <div class="player__controls">
-              <button class="pbtn" type="button" data-player="prev" aria-label="Previous chapter" data-i18n-attr="aria-label:player.prev">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 6v12M18 6l-8 6 8 6z"/></svg>
-              </button>
-              <button class="pbtn pbtn--play" type="button" data-player="play" aria-label="Play" aria-pressed="false">
-                <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>
-                <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5h3v14H8zM13 5h3v14h-3z"/></svg>
-              </button>
-              <button class="pbtn" type="button" data-player="next" aria-label="Next chapter" data-i18n-attr="aria-label:player.next">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 6v12M6 6l8 6-8 6z"/></svg>
-              </button>
-            </div>
-            <ol class="player__list">
-              <li><button type="button" data-track="0"><span class="n">01</span><span class="t" data-i18n="city.rio">Rio de Janeiro</span><span class="m" data-i18n="who.rio.meta">Home</span></button></li>
-              <li><button type="button" data-track="1"><span class="n">02</span><span class="t" data-i18n="city.valencia">Valencia</span><span class="m" data-i18n="who.valencia.meta">2023 to 2024</span></button></li>
-              <li><button type="button" data-track="2" aria-current="true"><span class="n">03</span><span class="t" data-i18n="city.boston">Boston</span><span class="m" data-i18n="who.boston.meta">2024 to now</span></button></li>
-              <li><button type="button" data-track="3"><span class="n">04</span><span class="t" data-i18n="who.next">Next</span><span class="m" data-i18n="who.next.meta">May 2027</span></button></li>
-            </ol>
+            <p class="now__label" id="now-label"><span class="dot" aria-hidden="true"></span><span data-i18n="now.label">Currently</span></p>
+            <dl class="now__list">
+              <div class="now__row">
+                <dt data-i18n="now.studying">Studying</dt>
+                <dd><strong data-i18n="now.studyingValue">Music Business (Management)</strong><span data-i18n="now.studyingMeta">Berklee College of Music, Class of 2027</span></dd>
+              </div>
+              <div class="now__row">
+                <dt data-i18n="now.recently">Recently</dt>
+                <dd><strong>LiveMode (CazéTV)</strong><span data-i18n="exp.livemode.role">Marketing and Music Booking Intern</span></dd>
+              </div>
+              <div class="now__row">
+                <dt data-i18n="now.building">Building</dt>
+                <dd><strong><a href="https://blueprint.gabi-828.workers.dev/" target="_blank" rel="noopener">BluePrint <span aria-hidden="true">↗</span></a></strong><span data-i18n="now.buildingMeta">A plain-language guide to how the music industry works</span></dd>
+              </div>
+              <div class="now__row now__row--goal">
+                <dt data-i18n="now.looking">Looking for</dt>
+                <dd><strong data-i18n="now.lookingValue">My first full-time role in artist development</strong></dd>
+              </div>
+            </dl>
           </aside>
         </div>
       </section>
