@@ -76,7 +76,7 @@
     });
 
     var isPortfolio = document.body.hasAttribute('data-page-portfolio');
-    var title = t(isPortfolio ? 'meta.titlePortfolio' : 'meta.title');
+    var title = t(document.body.getAttribute('data-title-key') || (isPortfolio ? 'meta.titlePortfolio' : 'meta.title'));
     if (title) document.title = title;
     var desc = $('meta[name="description"]');
     if (desc && t('meta.description')) desc.setAttribute('content', t('meta.description'));

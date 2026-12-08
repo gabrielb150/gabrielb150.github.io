@@ -38,7 +38,7 @@ Open `js/portfolio.js`. Each item has:
 - `statusText`: what the badge says, in EN and PT
 - `links`: buttons, each with a label (EN and PT) and an `href`
 
-Example: when the cover letter is finished, change item 2 to `status: 'done'` and `statusText: { en: 'Done', pt: 'Concluído' }`, then add a link to the PDF.
+Example: when the Five in Five deck is finished, change item 4 to `status: 'done'` and `statusText: { en: 'Done', pt: 'Concluído' }`, then add a link to the PDF.
 
 ## How to swap files
 

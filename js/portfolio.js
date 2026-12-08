@@ -2,7 +2,7 @@
   LHUM 400 portfolio items.
   To update an item, change its "status" and/or "links" below. That's it.
 
-  status: "done" | "progress" | "replaced"   (sets the badge color)
+  status: "done" | "progress"   (sets the badge color)
   statusText: what the badge says, in EN and PT
   links: list of { label: {en, pt}, href }   ("resume" as href = the resume PDF in the current language)
 */
@@ -20,22 +20,15 @@ window.PORTFOLIO_ITEMS = [
   {
     n: 2,
     title: { en: 'Resume with Cover Letter', pt: 'Currículo com carta de apresentação' },
-    status: 'progress',
-    statusText: { en: 'Resume done · cover letter in progress', pt: 'Currículo pronto · carta de apresentação em andamento' },
+    status: 'done',
+    statusText: { en: 'Done', pt: 'Concluído' },
+    note: {
+      en: 'I write a new cover letter for each job I apply to, so there is no general one here.',
+      pt: 'Eu escrevo uma carta de apresentação nova para cada vaga a que me candidato, por isso não há uma carta genérica aqui.'
+    },
     links: [
       { label: { en: 'Resume (PDF)', pt: 'Currículo (PDF)' }, href: 'resume' }
     ]
-  },
-  {
-    n: 3,
-    title: { en: 'Informational Interview', pt: 'Entrevista informacional' },
-    status: 'replaced',
-    statusText: { en: 'Replaced', pt: 'Substituído' },
-    note: {
-      en: 'Doing both the website and LinkedIn in Item 1 lets me drop one item.',
-      pt: 'Fazer o site e o LinkedIn no Item 1 me permite retirar um item.'
-    },
-    links: []
   },
   {
     n: 4,
@@ -52,10 +45,12 @@ window.PORTFOLIO_ITEMS = [
   },
   {
     n: 5,
-    title: { en: 'Career Advancement Plan or Strengths Assessment', pt: 'Plano de Avanço de Carreira ou Avaliação de Pontos Fortes' },
-    status: 'progress',
-    statusText: { en: 'In progress', pt: 'Em andamento' },
-    links: []
+    title: { en: 'Career Advancement Plan', pt: 'Plano de Avanço de Carreira' },
+    status: 'done',
+    statusText: { en: 'Done', pt: 'Concluído' },
+    links: [
+      { label: { en: 'Read the plan', pt: 'Ler o plano' }, href: 'career-plan.html' }
+    ]
   },
   {
     n: 6,

@@ -45,14 +45,13 @@ Click and scroll in this order:
 5. **Selected work:** the first card is **BluePrint**, the music industry guide I design, write and build. Then the cards **stack** on top of each other. Stop on the Artist EPKs card and mention Press Play Kits, which I created.
 6. **Where I'm heading:** Now, Next, Long term, each lighting up.
 7. **Toggle to PT** (top right): the whole site switches to Portuguese, and the Resume button now opens my Portuguese currículo.
-8. **Contact, then LHUM 400 Portfolio** (link at the very bottom): show the hub page with all 6 items and their status.
+8. **Contact, then LHUM 400 Portfolio** (link at the very bottom): show the hub page with every item and its status, and open the Career Advancement Plan.
 9. (Optional) Switch to the LinkedIn tab for 10 seconds.
 
 ## 6. What's next before Friday (about 20 sec)
 
-- Cover letter (Item 2)
+- Cover letter (Item 2) is marked done: "I write a new cover letter for each job I apply to, so there isn't one general letter."
 - Five in Five deck, Part 1 and Part 2 (Item 4)
-- Career Advancement Plan or Strengths Assessment (Item 5)
 - Best work piece (Item 6)
 - "When each one is done, I just flip its status on the portfolio page, so the site stays my living portfolio."
 
